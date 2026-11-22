@@ -5,8 +5,8 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
   <meta name="apple-mobile-web-app-capable" content="yes" />
   <meta name="mobile-web-app-capable" content="yes" />
-  <meta name="version" content="2.6.1" />
-  <title>茄苳國小 四上第二次評量總複習大冒險 v2.6.1｜國語・數學・自然・社會・英語</title>
+  <meta name="version" content="2.7.0" />
+  <title>茄苳國小 四上第二次評量總複習大冒險 v2.7.0｜國語・數學・自然・社會・英語</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Noto+Sans+TC:wght@500;700;900&display=swap" rel="stylesheet" />
@@ -749,7 +749,7 @@
       font-weight: 700;
     }
 
-    /* ===== iPad／平板優化（v2.6.1）===== */
+    /* ===== iPad／平板優化（v2.7.0）===== */
     * { -webkit-tap-highlight-color: transparent; }
     button, a, .stat-chip { touch-action: manipulation; }
     body { padding-left: env(safe-area-inset-left); padding-right: env(safe-area-inset-right); padding-bottom: env(safe-area-inset-bottom); -webkit-text-size-adjust: 100%; }
@@ -764,6 +764,79 @@
       .stat-chip, .btn-3d, .u-btn, .scope-toggle-btn { min-height: 46px; font-size: 1.05rem; }
       #concepts-stage .g4v-box { max-width: 980px; margin-left:auto; margin-right:auto; }
     }
+
+    /* ===== 近期評量實戰補強區（v2.7.0）===== */
+    .recent-focus-zone {
+      background: linear-gradient(135deg, #fffbeb 0%, #fff7ed 100%);
+      border: 3px solid #fb923c;
+      border-radius: 22px;
+      padding: 18px 20px;
+      margin-bottom: 18px;
+      box-shadow: 0 6px 18px rgba(234, 88, 12, 0.12);
+    }
+    .rfz-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 12px;
+      flex-wrap: wrap;
+      margin-bottom: 12px;
+    }
+    .rfz-title {
+      font-size: 1.2rem;
+      font-weight: 900;
+      color: #9a3412;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+    .rfz-badge {
+      background: #ea580c;
+      color: #fff;
+      font-size: 0.78rem;
+      font-weight: 900;
+      padding: 4px 10px;
+      border-radius: 999px;
+    }
+    .rfz-sub {
+      font-size: 0.9rem;
+      color: #7c2d12;
+      font-weight: 700;
+      margin-top: 4px;
+    }
+    .rfz-actions {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+      gap: 10px;
+    }
+    .rfz-btn {
+      border: 2.5px solid #fdba74;
+      background: #ffffff;
+      border-radius: 16px;
+      padding: 12px 14px;
+      text-align: left;
+      cursor: pointer;
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+      transition: transform 0.12s ease, box-shadow 0.12s ease;
+      box-shadow: 0 3px 0 #fed7aa;
+    }
+    .rfz-btn:hover { transform: translateY(-2px); box-shadow: 0 5px 0 #fb923c; }
+    .rfz-btn:active { transform: translateY(1px); }
+    .rfz-btn.primary { background: linear-gradient(135deg, #f97316, #ea580c); border-color: #c2410c; color: #fff; box-shadow: 0 4px 0 #9a3412; }
+    .rfz-btn.weak { background: linear-gradient(135deg, #ef4444, #dc2626); border-color: #b91c1c; color: #fff; box-shadow: 0 4px 0 #7f1d1d; }
+    .rfz-btn .rfz-b-title { font-size: 1rem; font-weight: 900; }
+    .rfz-btn .rfz-b-desc { font-size: 0.82rem; font-weight: 700; opacity: 0.92; }
+    .q-pill.src { background: #fff7ed; color: #c2410c; border: 1.5px solid #fdba74; }
+    .q-pill.weak { background: #fef2f2; color: #dc2626; border: 1.5px solid #fca5a5; }
+    @media (min-width: 700px) {
+      .rfz-title { font-size: 1.35rem; }
+      .rfz-btn { padding: 14px 16px; min-height: 76px; }
+      .rfz-btn .rfz-b-title { font-size: 1.08rem; }
+      .rfz-btn .rfz-b-desc { font-size: 0.9rem; }
+    }
   </style>
 </head>
 <body>
@@ -773,8 +846,8 @@
         <span>🏫</span>
         <span>桃園八德・茄苳國小 四上</span>
       </div>
-      <span class="ver-badge" id="g4-version-badge">v2.6.1 框架版</span>
-      <a class="back-link-btn" href="index.html?v=2.6.1" title="返回波波熱血英語 1,080 關">🦉 英語 1,080 關主站</a>
+      <span class="ver-badge" id="g4-version-badge">v2.7.0 框架版</span>
+      <a class="back-link-btn" href="index.html?v=2.7.0" title="返回波波熱血英語 1,080 關">🦉 英語 1,080 關主站</a>
     </div>
     <div class="nav-stats">
       <div class="stat-chip">🔥 連對 <span id="stat-streak">0</span></div>
@@ -804,7 +877,7 @@
           </p>
           <div class="hero-meta-pills">
             <span class="hero-tag">📖 國語：翰林四上 (L7~L12)</span>
-            <span class="hero-tag">📐 數學：南一四上 (U6~U10)</span>
+            <span class="hero-tag">📐 數學：南一四上 (U5~U10)</span>
             <span class="hero-tag">🔬 自然：翰林四上 (U3~U4)</span>
             <span class="hero-tag">🌏 社會：翰林四上 (U4~U6)</span>
             <span class="hero-tag">🇬🇧 英語：翰林 Here We Go 3 (U3~U4)</span>
@@ -819,6 +892,9 @@
           </button>
         </div>
       </div>
+
+      <!-- 🔥 近期評量實戰補強區（學校作業簿／考卷精選） -->
+      <div class="recent-focus-zone" id="recent-focus-zone"></div>
 
       <!-- 互動復習遊樂場＆難度調整列 -->
       <div class="arcade-strip">
@@ -917,7 +993,7 @@
   </main>
 
   <footer class="footer-note">
-    🏫 桃園市八德區茄苳國小 四年級上學期（115 學年度）第二次定期評量 總複習架構｜版本 <span id="footer-ver">v2.6.1</span>｜後續提供校內評量後可持續更新題庫
+    🏫 桃園市八德區茄苳國小 四年級上學期（115 學年度）第二次定期評量 總複習架構｜版本 <span id="footer-ver">v2.7.0</span>｜後續提供校內評量後可持續更新題庫
   </footer>
 
   <!-- 評量擴充 & 自訂題庫 Modal -->
@@ -940,8 +1016,8 @@
     </div>
   </div>
 
-  <script src="curriculum_g4_jdes.js?v=2.6.1"></script>
-  <script src="g4_visuals.js?v=2.6.1"></script>
+  <script src="curriculum_g4_jdes.js?v=2.7.0"></script>
+  <script src="g4_visuals.js?v=2.7.0"></script>
   <script>
     (function () {
       var k = 'g4_text_scale', sc = parseFloat(localStorage.getItem(k));
@@ -1015,7 +1091,7 @@
     class JdesGrade4App {
       constructor() {
         this.saveKey = 'jdes_g4_exam2_save_v1';
-        this.baseData = window.JDES_G4_DATA || { meta: { version: '2.6.1' }, subjects: [] };
+        this.baseData = window.JDES_G4_DATA || { meta: { version: '2.7.0' }, subjects: [] };
         this.activeSubjectFilter = 'all';
         this.difficulty = 'normal';
         this.gems = 0;
@@ -1146,8 +1222,73 @@
         window.scrollTo({ top: 0, behavior: 'smooth' });
       }
 
+      gatherWorkbookQuestions(onlyWeak = false) {
+        const all = this.gatherQuestions('all', null);
+        return all.filter(q => Boolean(q.sourceTag) && (!onlyWeak || Boolean(q.focusWeak)));
+      }
+
+      renderRecentFocusZone() {
+        const el = document.getElementById('recent-focus-zone');
+        if (!el) return;
+        const wbAll = this.gatherWorkbookQuestions(false);
+        const wbWeak = this.gatherWorkbookQuestions(true);
+        if (!wbAll.length) {
+          el.style.display = 'none';
+          return;
+        }
+        el.style.display = 'block';
+        el.innerHTML = `
+          <div class="rfz-head">
+            <div>
+              <div class="rfz-title">
+                <span>🔥 近期評量實戰補強區</span>
+                <span class="rfz-badge">已收錄 ${wbAll.length} 題作業簿精選</span>
+              </div>
+              <div class="rfz-sub">同步南一四上數學作業簿 第 11～17 回（U5 三角形・U6 分數・U7 數量關係・U8 整數四則），集中刷近期考點與紅筆易錯題！</div>
+            </div>
+          </div>
+          <div class="rfz-actions">
+            <button class="rfz-btn primary" onclick="g4App.startWorkbookQuiz(false)">
+              <span class="rfz-b-title">📐 作業簿第11～17回 全範圍特訓 (${wbAll.length} 題)</span>
+              <span class="rfz-b-desc">U5～U8 實戰變換題・每題標註對應作業簿回數</span>
+            </button>
+            <button class="rfz-btn weak" onclick="g4App.startWorkbookQuiz(true)">
+              <span class="rfz-b-title">⚠️ 紅筆易錯題重點搶救 (${wbWeak.length} 題)</span>
+              <span class="rfz-b-desc">全等對應邊・帶化假大數乘・奇偶乘法・四則檢查</span>
+            </button>
+            <button class="rfz-btn" onclick="g4App.openConcepts('math', 'math-u5')">
+              <span class="rfz-b-title" style="color:#9a3412;">🔺 新增！第5單元《三角形》動畫圖解</span>
+              <span class="rfz-b-desc" style="color:#7c2d12;">邊角分類圖鑑＋全等旋轉找對應邊紅綠藍動畫</span>
+            </button>
+            <button class="rfz-btn" onclick="g4App.startWorkbookMonster()">
+              <span class="rfz-b-title" style="color:#9a3412;">🦖 作業簿實戰・怪獸對決</span>
+              <span class="rfz-b-desc" style="color:#7c2d12;">用近期數學作業簿題目發射火球打倒魔王！</span>
+            </button>
+          </div>
+        `;
+      }
+
+      startWorkbookQuiz(onlyWeak = false) {
+        const raw = this.gatherWorkbookQuestions(onlyWeak);
+        if (!raw.length) return alert('目前沒有對應的作業簿精選題目！');
+        const picked = [...raw].sort(() => Math.random() - 0.5);
+        this.launchQuiz({
+          mode: 'unit',
+          title: onlyWeak ? '⚠️ 作業簿紅筆易錯題・重點搶救' : '🔥 數學作業簿 第11～17回 實戰特訓',
+          questions: picked.map(q => this.shuffleOptionsQuestion(q)),
+          timed: false
+        });
+      }
+
+      startWorkbookMonster() {
+        const raw = this.gatherWorkbookQuestions(false);
+        if (!raw.length) return alert('目前沒有對應的作業簿精選題目！');
+        this.startMonsterBattle('math', raw);
+      }
+
       renderHome() {
         this.updateStatsUI();
+        this.renderRecentFocusZone();
 
         // 科目頁籤
         const tabsEl = document.getElementById('subject-tabs');
@@ -1416,6 +1557,8 @@
             <span class="q-pill">${q.subjectIcon} ${q.subjectName}</span>
             <span class="q-pill">${q.unitLabel}</span>
             <span class="q-pill">${q.tag || '段考複習'}</span>
+            ${q.sourceTag ? `<span class="q-pill src">📘 ${q.sourceTag}</span>` : ''}
+            ${q.focusWeak ? `<span class="q-pill weak">⚠️ 易錯加強</span>` : ''}
             <span class="q-pill">${diffLabel}</span>
             ${q.audioEn ? `<button class="scope-toggle-btn" onclick="speakEnglish('${q.audioEn.replace(/'/g, "\\'")}')">🔊 聽英文發音</button>` : ''}
           </div>
@@ -1560,8 +1703,8 @@
         this.renderHome();
       }
 
-      startMonsterBattle(subFilter = 'all') {
-        const pool = this.gatherQuestions(subFilter, null);
+      startMonsterBattle(subFilter = 'all', customPool = null) {
+        const pool = customPool || this.gatherQuestions(subFilter, null);
         if (!pool.length) return alert('請先在「二次段考範圍」保留至少一個單元！');
         this.stopMiniGame();
 

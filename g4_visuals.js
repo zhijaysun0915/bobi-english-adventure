@@ -246,6 +246,43 @@
   more('eng-rev2', [{ title: '考前自我檢查表', caption: '每項都會了才算準備好。',
     html: steps([['會分辨單複數嗎？', 'What\'s this? / What are these?'],['會禮貌點餐嗎？', 'Yes, please. / No, thank you.'],['會聽出 v/f、z/s 嗎？', '嘴型與喉嚨震動不同'],['會拼單字嗎？', 'zebra, zero, van, five']]) }]);
 
+  /* ============ v2.7.0 數學作業簿第11~17回專屬動畫圖解 ============ */
+  V['math-u5'] = [
+    { title: '三角形邊角分類圖鑑（作業簿第11回）', caption: '依邊分：正三角形（3邊等長、3角60°）、等腰三角形（2腰等長、2底角一樣大）。依角分：銳角、直角（1個90°）、鈍角（1個>90°）。',
+      html: svg('0 0 520 185', `
+        <g class="pop" style="--i:0"><polygon points="65,30 22,108 108,108" fill="#dcfce7" stroke="#16a34a" stroke-width="3.5"/><text x="51" y="92" font-size="13" fill="#15803d">60°</text><text x="24" y="132" font-size="14" fill="#15803d">正三角形</text><text x="18" y="150" font-size="12" fill="#475569">3邊等長・銳角</text></g>
+        <g class="pop" style="--i:0.8"><polygon points="195,24 155,108 235,108" fill="#dbeafe" stroke="#2563eb" stroke-width="3.5"/><line x1="169" y1="62" x2="181" y2="68" stroke="#dc2626" stroke-width="3"/><line x1="209" y1="68" x2="221" y2="62" stroke="#dc2626" stroke-width="3"/><text x="158" y="132" font-size="14" fill="#1d4ed8">等腰三角形</text><text x="150" y="150" font-size="12" fill="#475569">2腰相等・2底角=</text></g>
+        <g class="pop" style="--i:1.6"><polygon points="290,32 290,108 372,108" fill="#fef3c7" stroke="#d97706" stroke-width="3.5"/><rect x="290" y="92" width="16" height="16" fill="none" stroke="#dc2626" stroke-width="2.5"/><text x="285" y="132" font-size="14" fill="#b45309">直角三角形</text><text x="278" y="150" font-size="12" fill="#475569">1直角＋2銳角</text></g>
+        <g class="pop" style="--i:2.4"><polygon points="435,55 395,108 505,108" fill="#fce7f3" stroke="#db2777" stroke-width="3.5"/><text x="422" y="88" font-size="12" fill="#be185d">120°</text><text x="405" y="132" font-size="14" fill="#be185d">鈍角三角形</text><text x="398" y="150" font-size="12" fill="#475569">1鈍角＋2銳角</text></g>
+        <text class="pop" style="--i:3" x="30" y="176" font-size="13" fill="#dc2626">⚠️ 陷阱：正三角形每個角是 60°（不是 90°），依角分類屬於「銳角三角形」！</text>`) },
+    { title: '全等三角形找「對應邊＆對應角」（易錯必看！）', caption: '別看上下左右位置！先找【一樣大的角】配出對應頂點（B↔D 90°、C↔E 40°、A↔F 50°），同顏色的邊就是對應邊！',
+      html: svg('0 0 520 205', `
+        <g class="pop" style="--i:0"><polygon points="55,35 55,145 190,145" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="2"/><rect x="55" y="129" width="16" height="16" fill="none" stroke="#334155" stroke-width="2"/><text x="42" y="30" font-size="15" fill="#1e293b">A(50°)</text><text x="34" y="164" font-size="15" fill="#1e293b">B(90°)</text><text x="186" y="164" font-size="15" fill="#1e293b">C(40°)</text></g>
+        <g class="pop" style="--i:0.6"><polygon points="320,40 455,40 455,150" fill="#e0f2fe" stroke="#cbd5e1" stroke-width="2"/><rect x="439" y="40" width="16" height="16" fill="none" stroke="#334155" stroke-width="2"/><text x="275" y="44" font-size="15" fill="#0369a1">E(40°)</text><text x="448" y="30" font-size="15" fill="#0369a1">D(90°)</text><text x="442" y="170" font-size="15" fill="#0369a1">F(50°)</text></g>
+        <g class="pop" style="--i:1.3"><line x1="55" y1="145" x2="190" y2="145" stroke="#ef4444" stroke-width="6"/><line x1="320" y1="40" x2="455" y2="40" stroke="#ef4444" stroke-width="6"/><text x="210" y="80" font-size="14" fill="#dc2626">紅邊：DE ↔ BC</text></g>
+        <g class="pop" style="--i:2.1"><line x1="55" y1="35" x2="55" y2="145" stroke="#22c55e" stroke-width="6"/><line x1="455" y1="40" x2="455" y2="150" stroke="#22c55e" stroke-width="6"/><text x="210" y="106" font-size="14" fill="#16a34a">綠邊：DF ↔ BA</text></g>
+        <g class="pop" style="--i:2.9"><line x1="55" y1="35" x2="190" y2="145" stroke="#3b82f6" stroke-width="6"/><line x1="320" y1="40" x2="455" y2="150" stroke="#3b82f6" stroke-width="6"/><text x="210" y="132" font-size="14" fill="#2563eb">藍邊：EF ↔ CA</text></g>
+        <text class="pop" style="--i:3.5" x="35" y="195" font-size="14" fill="#92400e">✨ 密技：把對應頂點寫在旁邊 (D=B, E=C, F=A)，讀 DE 就直接變 BC！</text>`) },
+    { title: '找對應邊 3 步驟口訣', caption: '作業簿第 12 回全等三角形題型，照這 3 步就不會看錯！',
+      html: steps([['① 先配對角度', '直角對直角（90°）、最大角對最大角、最小角對最小角'],['② 標上對應頂點', '在旋轉的三角形頂點旁，輕輕寫上對應的英文字母'],['③ 直接代換邊名', '例：D對B、E對C → 邊 DE 的對應邊就是邊 BC！']]) }
+  ];
+
+  more('math-u6', [{ title: '分數數線「往左數格」動畫（作業簿第14回）', caption: '把 0 到 1 平分 6 格，每格是 1/6。往左數就是退後（減法）：從 3 往左跳 3 格 → 2又3/6！',
+    html: svg('0 0 520 155', `
+      <line class="draw" style="--len:460" x1="30" y1="95" x2="490" y2="95" stroke="#334155" stroke-width="4"/>
+      ${[0,1,2,3].map(i => `<line x1="${30+i*144}" y1="81" x2="${30+i*144}" y2="109" stroke="#334155" stroke-width="4"/><text x="${25+i*144}" y="132" font-size="18" fill="#1e293b">${i}</text>`).join('')}
+      ${Array.from({length:18},(_,k)=>`<line x1="${30+k*24}" y1="89" x2="${30+k*24}" y2="101" stroke="#94a3b8" stroke-width="2"/>`).join('')}
+      <g class="pop" style="--i:0.8"><circle cx="462" cy="95" r="7" fill="#3b82f6"/><text x="444" y="65" font-size="14" fill="#1d4ed8">起點 3</text></g>
+      <path class="draw" style="--len:140;animation-delay:.7s" d="M 462 85 Q 426 42 390 85" fill="none" stroke="#ef4444" stroke-width="3.5" stroke-dasharray="6,4"/>
+      <g class="pop" style="--i:1.8"><circle cx="390" cy="95" r="9" fill="#ef4444"/><text x="330" y="42" font-size="15" fill="#dc2626">⬅ 往左 3 格 ＝ 2又3/6</text></g>
+      <g class="pop" style="--i:2.6"><circle cx="342" cy="95" r="8" fill="#16a34a"/><text x="200" y="72" font-size="14" fill="#15803d">2又1/6 ＝ 13個 1/6</text></g>`) }]);
+
+  more('math-u7', [{ title: '客運座位表＆奇偶乘法速查（作業簿第15～16回）', caption: '每排 3 個座位：除以 3 整除（3,6,9,12…）都在左窗！奇偶乘法只要有「偶數」乘進去，結果一定是偶數！',
+    html: steps([['客運座位（3 個一排）', '右靠窗兼走道：1, 4, 7, 10…（÷3餘1）｜左走道：2, 5, 8…（÷3餘2）｜左窗：3, 6, 9, 12…（3的倍數）'],['百數表口訣', '往右 ＋1、往左 −1；往下 ＋10、往上 −10'],['⚠️ 乘法奇偶（易錯！）', '奇 × 偶 ＝ 偶（例：47 × 68 一定是偶數！）｜偶 × 偶 ＝ 偶｜只有「奇 × 奇 ＝ 奇」']]) }]);
+
+  more('math-u8', [{ title: '同級算式「帶符號搬家」相等嗎？（作業簿第17回）', caption: '只有加減、或只有乘除時，數字必須「連同前面符號一起搬」，答案才一樣！',
+    html: steps([['✅ 答案一樣：643 − 25 ＋ 88 ＝ 643 ＋ 88 − 25', '「−25」和「＋88」各自帶著原本符號交換位置 → 相等！'],['✅ 答案一樣：450 × 25 ÷ 45 ＝ 450 ÷ 45 × 25', '「×25」和「÷45」帶符號交換，先算 450÷45=10 更好算！'],['❌ 答案不同：600 × 15 ÷ 40 ≠ 600 × 40 ÷ 15', '15 原本是乘、40 原本是除，符號跟數字錯位 → 答案變了！']]) }]);
+
   // 產生卡片 HTML（含重播鈕）
   root.G4_VISUALS = V;
   root.G4_renderVisuals = function (unitId) {
