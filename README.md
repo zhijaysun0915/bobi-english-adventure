@@ -137,6 +137,29 @@
 
 ---
 
+## 📸 實機畫面與最新驗證狀態
+
+目前開發狀態：**全數 12 等級 / 192 關 / 768 道題目皆已完成自動化驗證與實機畫面測試（`scramblePass: 192 / 192`）**。
+
+| 主畫面與 16 關冒險地圖 | 12 大等級自由切換 |
+| :---: | :---: |
+| ![主畫面地圖](docs/screenshots/01_home_map.png) | ![等級切換彈窗](docs/screenshots/02_tier_selector.png) |
+
+| 重組句子中文提示框 (修復完成) | 實機作答與正確判定畫面 |
+| :---: | :---: |
+| ![重組句子中文提示](docs/screenshots/03_scramble_question.png) | ![重組句子答對判定](docs/screenshots/04_scramble_verified_pass.png) |
+
+---
+
+## 📚 開發歷史、Issue 追蹤與驗證記錄
+
+- 📋 **[Issue 歷史記錄與演進追蹤 (docs/ISSUES_HISTORY.md)](docs/ISSUES_HISTORY.md)**  
+  完整記錄從初版上線、12 等級擴充到修復「重組句子缺少中文翻譯與答案倒序 Bug (#005)」的根因分析與修復細節。
+- ✅ **[系統驗證記錄與實機測試報告 (docs/VERIFICATION.md)](docs/VERIFICATION.md)**  
+  包含 Node.js 全量題庫/語法檢查數據，以及 Headless Chrome 實機 DOM 操作驗證結果與截圖。
+
+---
+
 ## 📄 授權條款 (License)
 
 本專案採用 [MIT License](LICENSE) 授權，歡迎家長、國小至大學師生與英語進修者自由分享與教學使用。
